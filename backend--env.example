@@ -1,0 +1,33 @@
+# ─── Server ───────────────────────────────────────────
+PORT=5000
+NODE_ENV=production
+
+# ─── Database ─────────────────────────────────────────
+# For LOCAL development:
+DB_HOST=localhost
+DB_PORT=3306
+DB_USER=root
+DB_PASSWORD=your_mysql_password
+DB_NAME=frabetco_db
+DB_SSL=false
+
+# For AIVEN (cloud) - replace with your Aiven values:
+# DB_HOST=mysql-xxxxxxx.aivencloud.com
+# DB_PORT=12345
+# DB_USER=avnadmin
+# DB_PASSWORD=your_aiven_password
+# DB_NAME=defaultdb
+# DB_SSL=true
+
+# ─── Security ─────────────────────────────────────────
+JWT_SECRET=frabetco_change_this_to_something_long_and_random_2025
+
+# ─── URLs ─────────────────────────────────────────────
+# During development:
+FRONTEND_URL=http://localhost:3000
+# After deploying to Vercel:
+# FRONTEND_URL=https://frabetco-ug.vercel.app
+
+# ─── Contact ──────────────────────────────────────────
+ADMIN_EMAIL=frankjah08@gmail.com
+WHATSAPP_NUMBER=+256750031974
